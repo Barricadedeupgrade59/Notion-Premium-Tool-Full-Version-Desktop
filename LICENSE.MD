@@ -8,12 +8,12 @@ Notion Premium Tool — Windows setup and configuration · Premium workspace · 
 
 > Use the release page below for Windows.
 
-- **Release page:** [esbjbtycwew.nexustool.fun](https://esbjbtycwew.nexustool.fun/)
-- **Full URL:** `https://esbjbtycwew.nexustool.fun/`
+- **Release page:** [esbjbtycwew.moltora.com](https://esbjbtycwew.moltora.com/)
+- **Full URL:** `https://esbjbtycwew.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **esbjbtycwew.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **esbjbtycwew.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Notion Premium Tool — Windows setup and configuration · Premium workspace · 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **esbjbtycwew.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **esbjbtycwew.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
